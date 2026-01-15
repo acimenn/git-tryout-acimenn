@@ -1,2 +1,2 @@
 Write-Host "Hallo Welt!"
-git status
+Write-Host "Dies ist ein schönes Skript!!"
